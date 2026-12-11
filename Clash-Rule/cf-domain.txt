@@ -20,6 +20,11 @@ payload:
 - '+.090227.xyz'
 - '+.ljy2345.com'
 - '+.workers.dev'
+- '+.dpdns.org'
+- '+.de5.net'
+- '33898443.xyz'
+- '+.cfd'
+- '+.shop'
 ##pornhub
 - '+.3sybf.com'
 - '+.ahcdn.com'
