@@ -6,12 +6,9 @@ payload:
 - '+.cf.090227.xyz'
 - '+.api-iptest.bestip.one'
 - '+.o00o.ooo'
-- '+.dpdns.org'
-- '+.de5.net'
-- '33898443.xyz'
-- '+.cfd'
+
 - '+.ccwu.cc'
-- '+.shop'
+
 - '+.ai'
 - '+.dns.google.com'
 - '+.uukanshu.cc'
