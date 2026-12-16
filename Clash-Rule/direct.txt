@@ -144,3 +144,7 @@ payload:
 - '+.cloudflare-quic.com'
 - '+.mtalk.google.com'
 - '+.android.clients.google.com'
+- '+.202607.shop'
+- '+.dpdns.org'
+- '+.de5.net'
+- '+.hidns.vip'
