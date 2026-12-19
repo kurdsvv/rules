@@ -12,13 +12,6 @@
 #### Rule Providers 配置方式
 
 ```yaml
-rule-providers:
-  Myrejetct:
-    type: http
-    behavior: domain
-    url: https://anti-ad.net/clash.yaml
-    path: ./ruleset/Myrejetct.yaml
-    interval: 259200
   cncidr:
     type: http
     behavior: ipcidr
@@ -65,12 +58,6 @@ rule-providers:
     path: ./ruleset/telegramcidr.yaml
     interval: 259200
 
-  DropIP:
-    type: http
-    behavior: ipcidr
-    url: https://raw.githubusercontent.com/kurdsvv/rules/refs/heads/master/Clash-Rule/DropIP.txt
-    path: ./ruleset/DropIP.yaml
-    interval: 259200
 
   private:
     type: http
@@ -103,12 +90,6 @@ rule-providers:
     path: ./ruleset/applications.yaml
     interval: 259200
 
-  icloud:
-    type: http
-    behavior: domain
-    url: "https://raw.githubusercontent.com/kurdsvv/rules/refs/heads/master/Clash-Rule/icloud.txt"
-    path: ./ruleset/icloud.yaml
-    interval: 259200
   
   apple:
     type: http
@@ -117,19 +98,6 @@ rule-providers:
     path: ./ruleset/apple.yaml
     interval: 259200
 
-  tld-cn:
-    type: http
-    behavior: domain
-    url: "https://raw.githubusercontent.com/kurdsvv/rules/refs/heads/master/Clash-Rule/tld-cn.txt"
-    path: ./ruleset/tld-cn.yaml
-    interval: 259200
-
-  tld-not-cn:
-    type: http
-    behavior: domain
-    url: "https://raw.githubusercontent.com/kurdsvv/rules/refs/heads/master/Clash-Rule/tld-not-cn.txt"
-    path: ./ruleset/tld-not-cn.yaml
-    interval: 259200
 ```
 
 #### 白名单模式 Rules 配置方式（推荐）
@@ -141,21 +109,18 @@ rule-providers:
 
 ```yaml
 rules:
-  - AND,((NETWORK,UDP),(DST-PORT,443)),REJECT
-  - PROCESS-NAME,Telegram.exe,Telegram
   - RULE-SET,reject,REJECT
-  - RULE-SET,applications,REJECT
-  - RULE-SET,Cloudflare,DIRECT,no-resolve
-  - RULE-SET,cncidr,DIRECT,no-resolve
-  - RULE-SET,private,cf-conn
-  - RULE-SET,proxy,节点选择
-  - RULE-SET,openai,cf-conn
-  - RULE-SET,telegramcidr,Telegram
+#  - RULE-SET,applications,REJECT
   - RULE-SET,direct,DIRECT
+  - RULE-SET,lancidr,DIRECT,no-resolve
+  - RULE-SET,telegramcidr,Telegram
+  - RULE-SET,private,自动选择
+  - RULE-SET,proxy,节点选择
+  - RULE-SET,openai,自动选择
   - RULE-SET,apple,DIRECT
+  - RULE-SET,cncidr,DIRECT,no-resolve
   - RULE-SET,cfdomain,cf-conn
-  - RULE-SET,Cloudflare,cf-conn
-  - RULE-SET,lancidr,DIRECT
+#  - RULE-SET,Cloudflare,DIRECT
   - MATCH,MATCH
 ```
 
