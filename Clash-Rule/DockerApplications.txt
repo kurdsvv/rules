@@ -1,0 +1,5 @@
+payload:
+  - PROCESS-NAME,Docker Desktop.exe
+  - PROCESS-NAME,com.docker.backend.exe
+  - PROCESS-NAME,dockerd.exe
+  - PROCESS-NAME,wsl.exe
