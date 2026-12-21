@@ -11,7 +11,6 @@ payload:
   - PROCESS-NAME,MicrosoftEdgeCP.exe
   - PROCESS-NAME,MicrosoftEdgeSH.exe
   - PROCESS-NAME,XBox.TCUI.exe
-  - PROCESS-NAME,msedgewebview2.exe
   - PROCESS-NAME,smartscreen.exe
   - PROCESS-NAME,MicrosoftEdgeUpdate.exe
   - PROCESS-NAME,updater.exe
