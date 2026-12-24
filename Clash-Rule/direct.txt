@@ -148,3 +148,4 @@ payload:
 - '+.dpdns.org'
 - '+.de5.net'
 - '+.hidns.vip'
+- '+.cloudflare.182682.xyz'
