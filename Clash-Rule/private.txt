@@ -3,7 +3,7 @@ payload:
 - '+.sosorg.nyc.mn'
 - '+.shodan.io'
 - '+.eu.org'
-- '+.cf.090227.xyz'
+
 - '+.api-iptest.bestip.one'
 - '+.o00o.ooo'
 
