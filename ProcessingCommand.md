@@ -78,3 +78,5 @@ for %i in (*.webm) do ffmpeg -i "%i"  -c:v h264_nvenc "%~ni.mp4"
 
 for %i in (*.webm) do ffmpeg -i "%i" -vf "scale=trunc(iw/2)*2:trunc(ih/2)*2" -pix_fmt yuv420p -c:v h264_nvenc -preset p4 "%~ni.mp4"
 ```
+9.格式YAML文件
+yq -o=json -I=0 '.proxies[]' "RnsFG6Mx0RIk.yaml" | sed 's/^/  - /' | sed '1i proxies:' > "RnsFG6Mx0RIk2.yaml"
