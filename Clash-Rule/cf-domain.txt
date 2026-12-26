@@ -320,3 +320,12 @@ payload:
 - '+.every1dns.net'
 - '+.one.one.one'
 - '+.pacloudflare.com'
+#俄罗斯网站
+- '+.ok.ru'
+- '+.cdn-vk.ru'
+- '+.okcdn.ru'
+- '+.tns-counter.ru'
+- '+.dzen.ru'
+- '+.mail.ru'
+- '+.tns-counter.ru'
+- '+.apptracer.ru'
